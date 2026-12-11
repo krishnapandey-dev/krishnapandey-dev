@@ -1,109 +1,125 @@
-<div align="center">
-  <img src="./assets/profile-banner.svg" alt="Krishna Pandey | Backend engineering and applied AI" width="100%" />
-  <br />
-  <br />
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#technical-toolkit">Tech stack</a> &nbsp;·&nbsp;
-  <a href="#engineering-focus">Engineering focus</a>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg" />
+  <img src="./assets/profile-banner-light.svg" alt="Krishna Pandey | Java backend, full-stack web and applied AI" width="100%" />
+</picture>
 
-## About
+<p align="center">
+  <a href="#selected-projects">Selected projects</a> &nbsp; / &nbsp;
+  <a href="#technical-toolkit">Technical toolkit</a> &nbsp; / &nbsp;
+  <a href="mailto:krishnarpandey07@gmail.com">Email me</a>
+</p>
 
-I'm a B.Tech student focused on **backend engineering and applied AI**. I enjoy turning ideas into working systems, from REST APIs and relational databases to model inference pipelines and explainable AI.
+I'm a **backend-focused software developer** and B.Tech student at **RAIT, Navi Mumbai**. I build APIs with **Java / Spring Boot** and **Python / FastAPI**, connect them to PostgreSQL, and build React interfaces for full-stack web applications.
 
-My primary stack is **Java + Spring Boot + PostgreSQL**, complemented by Python and FastAPI for AI-enabled services.
+**Open to backend, full-stack and applied AI internships, and entry-level software developer roles.** Based in the Mumbai region; open to remote and hybrid opportunities.
 
-## Featured projects
+## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [01 / RadiLens](https://github.com/krishnapandey-dev/Radi_Lens_Ai)
+### [01 / FinTracker](https://github.com/krishnapandey-dev/FinTracker)
 
-**Explainable medical AI · Research**
+**Java backend & full-stack web**
 
-Chest X-ray analysis research platform with multi-model inference, explainability and severity assessment.
+A personal finance application for transactions, category budgets, dashboards and CSV reports.
 
-`Python` `PyTorch` `FastAPI` `XAI`
+- Spring Security with JWT access tokens and refresh-token rotation.
+- User-scoped transaction queries, pagination and transactional service methods.
+- React client with PostgreSQL persistence and Docker Compose configuration.
 
-*Research-stage; not a clinical diagnostic tool.*
+`Java` `Spring Boot` `PostgreSQL` `React`
+
+[Authentication code](https://github.com/krishnapandey-dev/FinTracker/blob/main/fintracker-api/src/main/java/com/krishna/fintracker/service/impl/AuthServiceImpl.java) · [Transaction service](https://github.com/krishnapandey-dev/FinTracker/blob/main/fintracker-api/src/main/java/com/krishna/fintracker/service/impl/TransactionServiceImpl.java)
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / Vaultix
+### [02 / RadiLens](https://github.com/krishnapandey-dev/Radi_Lens_Ai)
 
-**Secure document management · In development**
+**Python services & applied AI**
 
-A document-management platform being built around secure access, document workflows and a modular backend.
+A chest X-ray analysis research application that connects model inference and explainability to a web workflow.
 
-`Java` `Spring Boot` `PostgreSQL` `React`
+- FastAPI endpoints, background analysis jobs and a separate inference service.
+- Supabase Auth / PostgreSQL and private Cloudflare R2 artifacts.
+- PyTorch models, Grad-CAM / LIME / SHAP, and a pytest suite for APIs and inference.
 
-*Currently private; implementation in progress.*
+`Python` `FastAPI` `PyTorch` `TypeScript`
+
+[Web app](https://radi-lens-ai.pages.dev) · [API source](https://github.com/krishnapandey-dev/Radi_Lens_Ai/tree/main/backend/api) · [Tests](https://github.com/krishnapandey-dev/Radi_Lens_Ai/tree/main/tests)
+
+<sub>Research project. Not intended for autonomous clinical diagnosis.</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [03 / FinTracker](https://github.com/krishnapandey-dev/FinTracker)
+### [03 / ThreatLens](https://github.com/krishnapandey-dev/ThreatLens)
 
-**Personal finance · Full stack**
+**Python backend & browser integration**
 
-Income and expense tracking, category budgets, reporting and token-based authentication.
+A phishing-detection prototype combining a Flask prediction API with a Chrome extension.
 
-`Java` `Spring Boot` `React` `PostgreSQL`
+- URL feature extraction and domain / IP lookup in the backend.
+- Current-tab scanning, popup results and phishing warning pages in the extension.
+
+`Python` `Flask` `JavaScript` `Chrome Extension`
+
+[Backend source](https://github.com/krishnapandey-dev/ThreatLens/tree/main/backend) · [Extension source](https://github.com/krishnapandey-dev/ThreatLens/tree/main/extension)
 
 </td>
 <td width="50%" valign="top">
 
-### [04 / ThreatLens](https://github.com/krishnapandey-dev/ThreatLens)
+### 04 / Vaultix
 
-**Cybersecurity · Applied ML**
+**Java full-stack project · In development**
 
-A phishing detection project combining a Python prediction backend with a browser extension.
+A document-management application currently being built in a private repository.
 
-`Python` `JavaScript` `Machine Learning`
+- Current foundation: Spring Boot API scaffold, OpenAPI configuration and centralized error responses.
+- React / TypeScript routing, login-page and dashboard shells, plus Docker configuration.
+- Next: authentication, document storage and sharing workflows.
+
+`Java` `Spring Boot` `React` `TypeScript`
+
+<sub>Private source. Core document-management features are still in progress.</sub>
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
+## Technical toolkit
 
-<br/>
-
-| Project | Focus |
+| Area | Technologies used in my projects |
 | :--- | :--- |
-| [AWS S3 Risk Analyzer](https://github.com/krishnapandey-dev/AWS-S3-Risk-Analyzer) | Rule-based cloud storage risk assessment |
-| [Krushi Rakshak](https://github.com/krishnapandey-dev/Krushi-Rakshak) | Agricultural pest risk prediction |
-| [Gold Price Prediction](https://github.com/krishnapandey-dev/Gold-Price-Prediction) | Applied machine learning |
-| [Car Price Analysis](https://github.com/krishnapandey-dev/Car-Price-Analysis) | Data exploration and analysis |
+| **Backend** | Java, Spring Boot, Spring Security, Spring Data JPA / Hibernate, Python, FastAPI, Flask |
+| **Web** | React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
+| **APIs & data** | REST APIs, JWT authentication, OpenAPI, SQL, PostgreSQL, Supabase, Cloudflare R2 |
+| **Applied AI** | PyTorch, scikit-learn, Grad-CAM, LIME, SHAP |
+| **Development & testing** | Git, Maven, Docker, Docker Compose, pytest, Postman |
+
+<details>
+<summary><b>Additional work</b></summary>
+
+<br />
+
+| Project | Scope |
+| :--- | :--- |
+| [AWS S3 Risk Analyzer](https://github.com/krishnapandey-dev/AWS-S3-Risk-Analyzer) | Rule-based storage-risk scoring, recommendations and a Streamlit dashboard |
+| [Krushi Rakshak](https://github.com/krishnapandey-dev/Krushi-Rakshak) | A Streamlit interface for agricultural pest-risk prediction |
+| [Gold Price Prediction](https://github.com/krishnapandey-dev/Gold-Price-Prediction) | A notebook-based regression and prediction-interface experiment |
+| [Car Price Analysis](https://github.com/krishnapandey-dev/Car-Price-Analysis) | Car resale-price prediction with training-aligned preprocessing and a Streamlit UI |
 
 </details>
 
-## Technical toolkit
-
-| Domain | Tools |
-| :--- | :--- |
-| **Languages** | ![Java](https://img.shields.io/badge/Java-172033?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-172033?style=flat-square&logo=python&logoColor=8cc8ff) ![SQL](https://img.shields.io/badge/SQL-172033?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-172033?style=flat-square&logo=javascript) |
-| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-172033?style=flat-square&logo=springboot) ![FastAPI](https://img.shields.io/badge/FastAPI-172033?style=flat-square&logo=fastapi) ![REST APIs](https://img.shields.io/badge/REST_APIs-172033?style=flat-square) |
-| **Data & AI** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172033?style=flat-square&logo=postgresql&logoColor=8cc8ff) ![PyTorch](https://img.shields.io/badge/PyTorch-172033?style=flat-square&logo=pytorch) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-172033?style=flat-square&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-172033?style=flat-square&logo=typescript&logoColor=8cc8ff) |
-| **Engineering tools** | ![Docker](https://img.shields.io/badge/Docker-172033?style=flat-square&logo=docker) ![Git](https://img.shields.io/badge/Git-172033?style=flat-square&logo=git) ![Postman](https://img.shields.io/badge/Postman-172033?style=flat-square&logo=postman) ![JUnit](https://img.shields.io/badge/JUnit-172033?style=flat-square&logo=junit5) |
-
-## Engineering focus
-
-- **Backend:** API design, authentication, authorization and database transactions.
-- **Systems:** Modularity, reliability, testing and cloud deployment.
-- **Applied AI:** Model inference, explainability and integration with application backends.
-
-**Currently focused on:** advancing RadiLens and building out Vaultix.
-
 ---
 
-<div align="center">
-  <sub>Backend first. Systems thinking. Continuous learning.</sub>
-</div>
+<p align="center">
+  <a href="mailto:krishnarpandey07@gmail.com">krishnarpandey07@gmail.com</a>
+  <br />
+  <sub>Java backend · Python services · Full-stack web · Applied AI</sub>
+</p>

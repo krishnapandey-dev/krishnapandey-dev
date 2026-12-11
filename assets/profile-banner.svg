@@ -1,8 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Krishna Pandey — Backend engineering and applied AI">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2e"/><stop offset="1" stop-color="#080e19"/></linearGradient><linearGradient id="line"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#5eead4"/></linearGradient><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#95aaca" stroke-opacity=".055"/></pattern></defs>
-<rect x="1" y="1" width="1198" height="308" rx="22" fill="url(#bg)" stroke="#263951"/><rect x="2" y="2" width="1196" height="306" rx="21" fill="url(#grid)"/>
-<rect x="48" y="49" width="4" height="210" rx="2" fill="url(#line)"/>
-<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="78" y="63" font-size="15" letter-spacing="3" fill="#7dd3fc">SOFTWARE ENGINEERING / INDIA</text><text x="78" y="243" font-size="16" fill="#a9bcd1">JAVA  /  SPRING BOOT  /  PYTHON  /  FASTAPI</text></g>
-<g font-family="Arial, Helvetica, sans-serif"><text x="76" y="136" font-size="58" font-weight="700" letter-spacing="-2" fill="#f1f5f9">Krishna Pandey</text><text x="79" y="181" font-size="27" font-weight="500" fill="#a5e3f3">Backend engineering. Applied AI.</text><text x="79" y="211" font-size="17" fill="#a9bcd1">Building reliable systems, one layer at a time.</text></g>
-<g transform="translate(892 41)" fill="none" stroke="#466482" stroke-width="1.4"><path d="M0 107H41M163 107H203M102 0V40M102 174V216M26 31L58 63M146 151L179 184M26 184L58 151M146 63L179 31" /><rect x="42" y="45" width="120" height="126" rx="19" stroke="#56b6d3" fill="#102238"/><rect x="54" y="57" width="96" height="102" rx="12" stroke="#355873"/><g fill="#5eead4" stroke="none"><circle cx="0" cy="107" r="4"/><circle cx="203" cy="107" r="4"/><circle cx="102" cy="0" r="4"/><circle cx="102" cy="216" r="4"/></g><text x="102" y="121" text-anchor="middle" font-family="ui-monospace,monospace" font-size="37" font-weight="bold" fill="#d9f5ff" stroke="none">KP</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
+  <title id="title">Krishna Pandey</title>
+  <desc id="description">Java backend, full-stack web and applied AI. Spring Boot, FastAPI, PostgreSQL and React.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1728" />
+      <stop offset="1" stop-color="#101c2e" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38bdf8" />
+      <stop offset="1" stop-color="#5eead4" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="278" rx="18" fill="url(#background)" stroke="#293b52" />
+  <path d="M52 37H1148" stroke="#293b52" />
+  <rect x="52" y="36" width="112" height="3" rx="1.5" fill="url(#accent)" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="52" y="72" font-size="13" font-weight="700" letter-spacing="2.5" fill="#83d9f5">SOFTWARE DEVELOPMENT</text>
+    <text x="48" y="143" font-size="62" font-weight="700" letter-spacing="-2" fill="#f1f5f9">Krishna Pandey</text>
+    <text x="52" y="183" font-size="24" fill="#d1dce9">Java backend · Full-stack web · Applied AI</text>
+  </g>
+  <text x="52" y="231" font-family="SFMono-Regular, Consolas, monospace" font-size="16" fill="#a6bbd0">Spring Boot / FastAPI / PostgreSQL / React</text>
+  <path d="M812 81V232" stroke="#293b52" />
+  <g transform="translate(850 82)">
+    <rect width="298" height="150" rx="12" fill="#0a1321" stroke="#30465e" />
+    <path d="M0 35H298" stroke="#30465e" />
+    <g fill="#61758b">
+      <circle cx="17" cy="18" r="3" />
+      <circle cx="29" cy="18" r="3" />
+      <circle cx="41" cy="18" r="3" />
+    </g>
+    <text x="278" y="22" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="1.5" fill="#a6bbd0">REQUEST / RESPONSE</text>
+    <g font-family="SFMono-Regular, Consolas, monospace" font-size="15">
+      <text x="19" y="67" fill="#7dd3fc">GET <tspan fill="#d1dce9">/api/v1/health</tspan></text>
+      <text x="19" y="94" fill="#5eead4">HTTP/1.1 200 OK</text>
+      <text x="19" y="125" fill="#a6bbd0">Content-Type: application/json</text>
+    </g>
+  </g>
 </svg>
